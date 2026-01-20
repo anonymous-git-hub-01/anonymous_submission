@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+ARCHS_results_multiconfig_*/
+*.png
+*.json
